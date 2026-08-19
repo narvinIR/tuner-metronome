@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tuner &amp; Metronome — a tuner that never guesses</title>
+<meta name="description" content="Tune any instrument and keep your time. One-time price, no ads, no subscription, no account — and no internet permission at all.">
+<style>
+:root {
+  color-scheme: light dark;
+  --bg: #FCF8F5;
+  --card: #FFFFFF;
+  --text: #1E1B18;
+  --muted: #52443B;
+  --accent: #8A4B12;
+  --on-accent: #FFFFFF;
+  --line: #D6C7BC;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #17130F;
+    --card: #221C17;
+    --text: #EDE0D8;
+    --muted: #D6C7BC;
+    --accent: #FFB77C;
+    --on-accent: #4A2500;
+    --line: #52443B;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  padding: 6vh 5vw 10vh;
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.6;
+}
+main { max-width: 42rem; margin: 0 auto; }
+h1 { font-size: clamp(2rem, 6vw, 3rem); margin: 0 0 .2em; letter-spacing: -.03em; }
+.tagline { font-size: 1.2rem; color: var(--muted); margin: 0 0 2.5rem; }
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 1.4rem 1.6rem;
+  margin: 1rem 0;
+}
+.card h2 { font-size: 1.1rem; margin: 0 0 .4em; }
+.card p { margin: 0; color: var(--muted); }
+.links { margin-top: 2.5rem; display: flex; flex-wrap: wrap; gap: .8rem; }
+.links a {
+  padding: .6rem 1.1rem;
+  border-radius: 999px;
+  background: var(--accent);
+  color: var(--on-accent);
+  text-decoration: none;
+  font-size: .95rem;
+}
+footer { margin-top: 3.5rem; color: var(--muted); font-size: .9rem; }
+</style>
+</head>
+<body>
+<main>
+
+<h1>Tuner &amp; Metronome</h1>
+<p class="tagline">A tuner that never guesses. A metronome that never drifts.</p>
+
+<div class="card">
+  <h2>Quiet when it is not sure</h2>
+  <p>No confidence, no arrow. While the sound is doubtful you see an empty scale and a calm “Play a note” — never an instruction to pull higher, which is how strings get broken.</p>
+</div>
+
+<div class="card">
+  <h2>Every instrument, nothing to unlock</h2>
+  <p>Chromatic by default, plus tunings for guitar, bass in four and five strings, ukulele, violin, viola and cello. There is nothing to buy inside.</p>
+</div>
+
+<div class="card">
+  <h2>A beat that does not drift</h2>
+  <p>Each beat is placed from the beginning of the count, so nothing accumulates. The lights and the vibration read their position from the same sound schedule you hear.</p>
+</div>
+
+<div class="card">
+  <h2>Nothing leaves your phone</h2>
+  <p>The app has no internet permission at all. Sound becomes a note and is discarded — no recording is ever made, kept or sent. No account, no ads, no subscription.</p>
+</div>
+
+<div class="links">
+  <a href="privacy.html">Privacy Policy</a>
+  <a href="privacy-ru.html">Политика конфиденциальности</a>
+</div>
+
+<footer>
+  Tuner &amp; Metronome · Kito Labs · <a href="mailto:rocket.8.fermenting@gmail.com">rocket.8.fermenting@gmail.com</a>
+</footer>
+
+</main>
+</body>
+</html>
